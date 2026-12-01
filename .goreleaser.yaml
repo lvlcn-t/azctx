@@ -97,17 +97,15 @@ homebrew_casks:
       - azctx
     dependencies:
       - formula: azure-cli
-    url:
-      verified: github.com/lvlcn-t/azctx/releases/download
     completions:
       bash: completions/azctx.bash
       zsh: completions/azctx.zsh
       fish: completions/azctx.fish
     hooks:
       post:
-        install: |
-          if OS.mac?
-            system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{staged_path}/azctx"]
+        install_steps: |
+          on_macos do
+            run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{ .StagedPath }}/azctx"]
           end
     zap:
       trash:
