@@ -1,6 +1,6 @@
 module github.com/lvlcn-t/azctx
 
-go 1.26
+go 1.26.0
 
 tool github.com/matryer/moq
 
@@ -17,7 +17,7 @@ require (
 	github.com/stretchr/testify v1.11.1
 	go.yaml.in/yaml/v4 v4.0.0
 	golang.org/x/mod v0.35.0
-	golang.org/x/oauth2 v0.36.0
+	golang.org/x/oauth2 v0.38.0
 	gopkg.in/ini.v1 v1.67.2
 )
 
